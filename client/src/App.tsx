@@ -110,7 +110,6 @@ function Router() {
           <Route path="/calendar">
             {() => <ProtectedRoute component={CalendarPage} />}
           </Route>
-          <Route path="/providers/:id/edit" component={NotFound} />
           <Route component={NotFound} />
         </Switch>
       </main>

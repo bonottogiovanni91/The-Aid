@@ -40,7 +40,7 @@ export default function Home() {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="/api/login">
+              <a href="/signup">
                 <Button data-testid="button-join-caregiver" size="lg" className="h-14 px-8 text-lg rounded-full shadow-xl shadow-primary/25 hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
                   Join as a Caregiver
                 </Button>

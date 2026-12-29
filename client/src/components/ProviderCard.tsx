@@ -1,6 +1,6 @@
 import { Star, MapPin, Clock } from "lucide-react";
 import { Link } from "wouter";
-import type { Provider } from "@shared/schema";
+import type { Provider } from "@shared/types";
 import { motion } from "framer-motion";
 
 interface ProviderCardProps {

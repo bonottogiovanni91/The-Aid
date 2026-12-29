@@ -53,17 +53,9 @@ export function Navbar() {
                     onClick={() => setUserMenuOpen((o) => !o)}
                     className="flex items-center gap-2 rounded-full px-3 py-1.5 hover:bg-accent transition-colors"
                   >
-                    {user?.profileImageUrl ? (
-                      <img
-                        src={user.profileImageUrl}
-                        alt="avatar"
-                        className="w-8 h-8 rounded-full object-cover"
-                      />
-                    ) : (
-                      <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary font-semibold text-sm">
+                    <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary font-semibold text-sm">
                         {(user?.firstName?.[0] || user?.email?.[0] || "U").toUpperCase()}
                       </div>
-                    )}
                     <span className="text-sm font-medium text-foreground">
                       {user?.firstName || "Account"}
                     </span>
@@ -113,12 +105,12 @@ export function Navbar() {
                 </div>
               ) : (
                 <div className="flex items-center gap-3">
-                  <a href="/api/login">
+                  <a href="/login">
                     <Button data-testid="button-login" variant="ghost" className="text-muted-foreground hover:text-foreground">
                       Log In
                     </Button>
                   </a>
-                  <a href="/api/login">
+                  <a href="/signup">
                     <Button data-testid="button-signup" className="bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20 hover:shadow-xl hover:-translate-y-0.5 transition-all">
                       Sign Up
                     </Button>
@@ -174,10 +166,10 @@ export function Navbar() {
                 </>
               ) : (
                 <>
-                  <a href="/api/login" onClick={() => setIsOpen(false)}>
+                  <a href="/login" onClick={() => setIsOpen(false)}>
                     <Button variant="outline" className="w-full justify-center">Log In</Button>
                   </a>
-                  <a href="/api/login" onClick={() => setIsOpen(false)}>
+                  <a href="/signup" onClick={() => setIsOpen(false)}>
                     <Button className="w-full justify-center">Sign Up</Button>
                   </a>
                 </>
